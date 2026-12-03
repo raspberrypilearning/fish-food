@@ -1,26 +1,26 @@
-## Introduction
+## Introduzione
 
-Train a machine learning model to recognise voice commands 'up', 'down', 'left', and 'right', and use them to control a fish in a fun game.
+Addestra un modello di apprendimento automatico a riconoscere i comandi vocali "su", "giù", "sinistra" e "destra" e usali per controllare un pesce in un gioco divertente.
 
-You will need a **microphone**.
+Avrai bisogno di un **microfono**.
 
-![A Scratch project with a clownfish and a doughnut in an underwater scene.](images/whatyouwillmake.png)
+![Un progetto Scratch con un pesce pagliaccio e una ciambella in una scena sottomarina](images/whatyouwillmake.png)
 
 \--- collapse ---
 
 ---
 
-## title: Where are my voice commands stored?
+## titolo: Dove sono memorizzati i comandi vocali?
 
-- This project uses a technology called 'machine learning'. Machine learning systems are trained using a large amount of data.
-- This project does not require you to create an account or log in. For this project, the examples you use to make the model are only stored temporarily in your browser (only on your machine).
+- Questo progetto usa una tecnologia chiamata 'apprendimento automatico'. I sistemi di apprendimento automatico sono formati utilizzando una grande quantità di dati.
+- Per questo progetto non dovrai creare un account o effettuare l'accesso. Per questo progetto, gli esempi che utilizzi per rendere il modello vengono memorizzati solo temporaneamente nel tuo browser (solo sul tuo dispositivo).
 
 \--- /collapse ---
 
 ## --- collapse ---
 
-## title: No YouTube? Download the videos!
+## titolo: Non riesci ad accedere a YouTube? Scarica i video!
 
-You can [download all the videos for this project](https://rpf.io/p/en/fish-food-go){:target="_blank"}.
+Puoi [scaricare tutti i video per questo progetto](https://rpf.io/p/en/fish-food-go){:target="_blank"}.
 
 \--- /collapse ---

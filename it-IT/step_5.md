@@ -1,4 +1,4 @@
-## Train the model
+## Addestra il modello
 
 <html>
 <div style="position: relative; width: 100%; overflow: hidden; padding-top: 56.25%;">
@@ -6,37 +6,37 @@
 </div>
 </html>
 
-You have gathered the examples you need, now you will use these examples to train your machine learning model.
+Hai raccolto gli esempi di cui hai bisogno, ora utilizzerai questi esempi per formare il tuo modello di apprendimento automatico.
 
 \--- task ---
 
-Click on **< Back to project** in the top left-hand corner.
+Clicca su **< Torna al progetto** nell'angolo in alto a sinistra.
 
-Click on **Learn & Test**.
+Clicca su **Impara & Testa**.
 
-Click on the button labelled **Train new machine learning model**. This may take a few minutes to complete.
-![Arrow pointing to a button saying 'Train new machine learning model'.](images/train-new-model.png)
+Fare clic sul pulsante con dicitura **Addestra il nuovo modello di apprendimento automatico**. Potrebbero volerci alcuni minuti.
+![Freccia che punta a un pulsante che dice 'Addestra la nuova modalità di apprendimento automatico.](images/train-new-model.png)
 
 \--- /task ---
 
-Once the training has finished, you can test how well your model recognises your voice commands.
+Una volta terminato l'addestramento, puoi verificare quanto il tuo modello riconosca i comandi vocali.
 
 \--- task ---
 
-Click the **Start listening** button, then say "left".
+Fare clic sul pulsante **Inizia ad ascoltare** e poi dici "sinistra".
 
 \--- /task ---
 
-If your machine learning model recognises it, it will display what it predicts you said.
-![Arrow pointing to the start listening button.](images/test-your-model.png)
+Se il tuo modello di apprendimento automatico lo riconosce, visualizzerà ciò che prevede tu abbia detto.
+![Freccia che punta al pulsante di ascolto iniziale.](images/test-your-model.png)
 
 \--- task ---
 
-Test whether the model recognises "up", "down", and "right" as well.
+Verifica se il modello riconosce anche "su", "giù" e "destra".
 
 \--- /task ---
 
-If you are not happy with how the model works, go back to the **Train** page and add more examples, then train your model again.
+Se non sei soddisfatto di come funziona il modello, torna alla pagina **Addestramento** e aggiungi altri esempi, poi addestra il tuo modello di nuovo.
 
 
 

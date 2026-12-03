@@ -1,4 +1,4 @@
-## Record the directions
+## Registra le direzioni
 
 <html>
 <div style="position: relative; width: 100%; overflow: hidden; padding-top: 56.25%;">
@@ -6,37 +6,37 @@
 </div>
 </html>
 
-Now you will record 8 examples of each word ('up', 'down', 'left', and 'right') so that your machine learning model can learn to recognise them.
+Ora registrerai 8 esempi di ogni parola ("su", "giù", "sinistra" e "destra") in modo che il tuo modello di apprendimento automatico possa imparare a riconoscerli.
 
 \--- task ---
 
-Click on **+ Add new label** on the top right of the screen and add a label called `left`.
+Clicca su **+ Aggiungi una nuova etichetta** in alto a destra dello schermo e aggiungi un'etichetta chiamata "sinistra".
 
 \--- /task ---
 
 \--- task ---
 
-Click on **+ Add example** inside the box for the new `left` label, and record yourself saying "left".
+Fai clic su **+ Aggiungi esempio** all'interno della casella per la nuova etichetta "sinistra" e registrati mentre dici "sinistra".
 
-Repeat until you have recorded **at least 8 examples**.
-
-\--- /task ---
-
-\--- task ---
-
-**+ Add new label** to create another label called `right` and record 8 examples of you saying "right".
+Ripeti fino a quando non hai registrato **almeno 8 esempi**.
 
 \--- /task ---
 
 \--- task ---
 
-**+ Add new label** to create another label called `up` and record 8 examples of you saying "up".
+**+ Aggiungi una nuova etichetta** per creare un'altra etichetta chiamata "destra" e registra 8 esempi di te mentre dici "destra".
 
 \--- /task ---
 
 \--- task ---
 
-**+ Add new label** to create another label called `down` and record 8 examples of you saying "down".
+**+ Aggiungi una nuova etichetta** per creare un'altra etichetta chiamata "su" e registra 8 esempi mentre dici "su".
+
+\--- /task ---
+
+\--- task ---
+
+**+ Aggiungi nuova etichetta** per creare un'altra etichetta chiamata "giù" e registrare 8 esempi in cui dici "giù".
 
 \--- /task ---
 

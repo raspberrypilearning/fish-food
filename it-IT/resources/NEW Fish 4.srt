@@ -5,8 +5,8 @@ quindi fare clic su "Impara & Testa".
 
 2
 00:00:09,120 --> 00:00:16,520
-Train your new machine learning 
-model - it might take a few minutes.
+Addestra il tuo nuovo modello di apprendimento automatico 
+- potrebbe volerci qualche minuto.
 
 3
 00:00:16,520 --> 00:00:19,720

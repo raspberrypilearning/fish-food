@@ -1,18 +1,18 @@
-## Challenge
+## Sfida
 
 \--- challenge ---
 
 \--- task ---
 
-Add a variable to keep track of the score, and add a point each time the fish eats some food.
+Aggiungi una variabile per tenere il punteggio e aggiungi un punto ogni volta che il pesce mangia un po 'di cibo.
 
 ## --- collapse ---
 
-## title: Show me how
+## titolo: Mostrami come
 
-Add the circled code to the **Food** sprite.
+Aggiungi il codice indicato nei cerchi allo sprite **Cibo**.
 
-![Scratch code: Set score to 0, show, repeat until y position < -170, change y by -3, if touching fish then change score by 1, hide.](images/score-hint.png)
+![Codice Scratch: Imposta il punteggio a 0, mostra, ripeti fino alla posizione y < -170, cambiare y di -3, se tocca il pesce quindi cambiare il punteggio di 1, nascondere. (images/score-hint.png)
 
 \--- /collapse ---
 
@@ -20,19 +20,19 @@ Add the circled code to the **Food** sprite.
 
 \--- task ---
 
-Add a new sprite that is not food, and deduct points if the fish eats it.
+Aggiungere un nuovo sprite che non è cibo, e dedurre punti se il pesce lo mangia.
 
 \--- /task ---
 
 \--- task ---
 
-Make the food fall at different random speeds.
+Fai cadere il cibo a diverse velocità casuali.
 
 \--- /task ---
 
 \--- task ---
 
-Or, if you prefer, make a completely different game that uses voice commands to control a character!
+Oppure, se preferisci, fai un gioco completamente diverso che utilizza comandi vocali per controllare un personaggio!
 
 \--- /task ---
 

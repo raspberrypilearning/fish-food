@@ -1,4 +1,4 @@
-## Set up the project
+## Imposta il progetto
 
 <html>
 <div style="position: relative; width: 100%; overflow: hidden; padding-top: 56.25%;">
@@ -8,34 +8,34 @@
 
 \--- task ---
 
-Go to [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/#!/login){:target="_blank"} in a web browser.
+Vai su [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/#!/login){:target="_blank"} in un browser web.
 
-Click on **Try it now**.
-
-\--- /task ---
-
-\--- task ---
-
-Click on **Projects** in the menu bar at the top.
-
-Click on the **+ Add a new project** button.
-
-Name your project `Fish food` and set it to learn to recognise **sounds**, and store data **in your web browser**. Then click on **Create**.
-![Creating a project](images/create-project.png)
-
-You should now see 'Fish food' in the projects list. Click on the project.
-![Project list with Fish food listed.](images/projects-list.png)
+Clicca su **Prova subito**.
 
 \--- /task ---
 
 \--- task ---
 
-Click on the **Train** button.
-![Project main menu with an arrow pointing to the Train button.](images/project-train.png)
+Clicca su **Progetti** nella barra dei menu in alto.
 
-If you see a pop-up message asking to use the microphone, click on **Allow on every visit**.
+Clicca sul pulsante **+ Aggiungi un nuovo progetto**.
 
-![Pop-up message asking to allow microphone use.](images/allow-microphone.png)
+Dai un nome al tuo progetto `Cibo per pesci` e impostalo per imparare a riconoscere **suoni**, e memorizza i dati **nel tuo browser web**. Quindi clicca su **Crea**.
+![Creare un progetto](images/create-project.png)
+
+Ora dovresti vedere 'Cibo per pesci' nella lista dei progetti. Clicca sul progetto.
+![Elenco progetti con cibo di pesce elencato.](images/projects-list.png)
+
+\--- /task ---
+
+\--- task ---
+
+Fare clic sul pulsante **Addestramento**.
+![Menù principale del progetto con una freccia che punta al pulsante Addestramento.](images/project-train.png)
+
+Se vedi un messaggio pop-up che chiede di usare il microfono, fai clic su **Consenti a ogni visita**.
+
+![Messaggio pop-up che chiede di consentire l'uso del microfono.](images/allow-microphone.png)
 
 \--- /task ---
 

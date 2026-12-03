@@ -1,4 +1,4 @@
-## Move the fish
+## Sposta il pesce
 
 <html>
 <div style="position: relative; width: 100%; overflow: hidden; padding-top: 56.25%;">
@@ -6,54 +6,54 @@
 </div>
 </html>
 
-Now that your model can distinguish between words, you can use it in a Scratch program to move a fish around the screen.
+Ora che il tuo modello può distinguere tra le parole, puoi usarle in un programma Scratch per spostare un pesce sullo schermo.
 
 \--- task ---
 
-Click on the **< Back to project** link.
+Clicca sul link **< Torna ai progetti**.
 
-Click on **Make**.
+Fare clic su **Programma**.
 
-Click on **Scratch 3**.
+Clicca su **Scratch 3**.
 
-Click on **Open in Scratch 3**.
+Clicca su **Apri in Scratch 3**.
 
 \--- /task ---
 
 \--- task ---
 
-Click on **Project templates** at the top and select the 'Fish food' project to load the fish sprite, which has some code already added to it.
+Fai clic su Modelli di progetto in alto e seleziona il progetto "Cibo per pesci" per caricare lo sprite del pesce, che ha già del codice aggiunto.
 
 \--- /task ---
 
-Machine Learning for Kids has added some special blocks to Scratch to allow you to use the model you just trained. Find them at the bottom of the blocks list.
+Il sito Machine Learning for Kids ha aggiunto alcuni blocchi speciali a Scratch per permetterti di utilizzare il modello che hai appena insegnato. Li trovi in fondo all'elenco dei blocchi.
 
-![A list of new blocks created by Machine Learning for Kids, including instructions such as 'Start listening', 'Stop listening', and 'When I hear left'.](images/new-blocks.png)
-
-\--- task ---
-
-With the **fish** sprite selected, click on the **Code** tab. Find the right place in the code and add a special block to tell the model to start listening.
-
-![In the fish sprite, a 'start listening' block is added after the 'when flag clicked' block.](images/start-listening.png)
-
-\--- /task ---
+Una lista di nuovi blocchi creati da Machine Learning for Kids, con istruzioni come 'Inizia ad ascoltare', 'Smetti di ascoltare' e 'Quando sento sinistra'.](images/new-blocks.png)
 
 \--- task ---
 
-Add the code for 'up' to the **Fish** sprite.
-![In the fish sprite, a 'when I hear up' block is added, then a 'point in direction 0' block.](images/starter-code.png)
+Con lo sprite **pesce** selezionato, fare clic sulla scheda **Codice**. Trova il posto giusto nel codice e aggiungi un blocco speciale per dire al modello di iniziare ad ascoltare.
+
+![Nel pesce, è stato aggiunto un blocco 'inizia ad ascoltare' dopo il blocco 'quando si clicca sulla bandierina'.](images/start-listening.png)
 
 \--- /task ---
 
 \--- task ---
 
-Look at the code you have to move the fish up, then see if you can work out the code for down, left, and right.
+Aggiungi il codice per "su" allo sprite **Pesce**.
+![Nel pesce, aggiungi un blocco 'quando sento su', poi un blocco 'punta nella direzione 0'.](images/starter-code.png)
+
+\--- /task ---
+
+\--- task ---
+
+Osserva il codice che hai per spostare il pesce verso l'alto, poi prova a ricavare il codice per spostarlo verso il basso, a sinistra e a destra.
 
 ## --- collapse ---
 
-## title: Show me how
+## titolo: Mostrami come
 
-![Three more pairs of blocks are added: 'When I hear left' and 'point in direction -90'; 'When I hear right' and 'point in direction 90'; 'When I hear down' and 'point in direction 180'.](images/finished-code.png)
+![Si aggiungono tre coppie di blocchi: 'Quando sento sinistra' e 'punta nella direzione -90'; 'Quando sento destra' e 'punta nella direzione 90'; 'Quando sento giù' e 'punta nella direzione 180'. (images/finished-code.png)
 
 \--- /collapse ---
 
@@ -61,7 +61,7 @@ Look at the code you have to move the fish up, then see if you can work out the 
 
 \--- task ---
 
-Click the **green flag** and say up, down, left, or right. Check that the fish moves in the direction you expected.
+Fai clic sulla **bandierina verde** e dici "su", "giù", "sinistra", "destra". Controlla che il pesce si muova nella direzione che ti aspettavi.
 
 \--- /task ---
 

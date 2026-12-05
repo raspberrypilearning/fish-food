@@ -1,0 +1,64 @@
+1
+00:00:05,480 --> 00:00:10,840
+Clicca su 'Torna ai progetti', quindi clicca su 'Programma'.
+
+2
+00:00:10,840 --> 00:00:15,400
+Utilizzerai il modello in Scratch 3.
+
+3
+00:00:15,400 --> 00:00:24,280
+Vai su "Modelli di progetto" e 
+trova il modello per Cibo per pesci.
+
+4
+00:00:24,280 --> 00:00:26,560
+È stato aggiunto del codice per te.
+
+5
+00:00:26,560 --> 00:00:33,000
+Apri il menu dei blocchi speciali del sito Machine Learning for Kids  
+e trascina un blocco "quando sento su".
+
+6
+00:00:33,000 --> 00:00:40,960
+Ora aggiungi del codice in modo che quando dici 
+la parola "su", il pesce si muova verso l'alto.
+
+7
+00:00:40,960 --> 00:00:45,840
+Fai lo stesso per "giù".
+
+8
+00:00:45,840 --> 00:00:52,960
+Aggiungi un po' di codice anche per "sinistra" e "destra".
+
+9
+00:00:52,960 --> 00:00:55,000
+Adesso è il momento di testare il modello.
+
+10
+00:00:55,000 --> 00:00:59,480
+Clicca sulla bandierina verde e poi di' "su"
+
+11
+00:00:59,480 --> 00:00:59,920
+"giù"
+
+12
+00:01:01,680 --> 00:01:03,200
+"sinistra"
+
+13
+00:01:03,200 --> 00:01:04,280
+e "destra".
+
+14
+00:01:04,280 --> 00:01:06,360
+Guarda il tuo pesce muoversi!
+
+15
+00:01:06,360 --> 00:01:13,520
+Usa la tua voce per spostare il 
+pesce e mangiare il cibo che cade.
+

@@ -1,0 +1,29 @@
+1
+00:00:03,760 --> 00:00:07,480
+Vai su rpf.io/ml4k
+
+2
+00:00:07,480 --> 00:00:10,920
+Clicca su 'Iniziamo', poi 'Prova subito'.
+
+3
+00:00:10,920 --> 00:00:16,560
+Aggiungi un nuovo progetto, chiamalo "Cibo per pesci", 
+e impostalo in modo che impari a riconoscere i suoni.
+
+4
+00:00:16,560 --> 00:00:19,440
+Memorizza i dati nel tuo browser web.
+
+5
+00:00:19,440 --> 00:00:21,520
+Clicca sul nome del progetto,
+
+6
+00:00:21,520 --> 00:00:23,160
+poi clicca su "Addestramento".
+
+7
+00:00:23,160 --> 00:00:29,640
+Consenti l'accesso al microfono se ti viene chiesto.
+

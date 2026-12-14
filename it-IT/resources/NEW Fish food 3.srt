@@ -1,0 +1,41 @@
+1
+00:00:00,400 --> 00:00:05,080
+Quindi ora è il momento di aggiungere campioni di addestramento 
+per i tuoi comandi effettivi.
+
+2
+00:00:05,080 --> 00:00:09,840
+Per prima cosa, aggiungerai un'etichetta chiamata "sinistra".
+
+3
+00:00:09,840 --> 00:00:14,800
+Ora registrati mentre dici la parola 'sinistra'.
+
+4
+00:00:14,800 --> 00:00:21,400
+Ripeti fino ad avere 
+otto esempi diversi.
+
+5
+00:00:21,400 --> 00:00:27,280
+Poi fai lo stesso per "destra".
+
+6
+00:00:27,280 --> 00:00:29,960
+E aggiungerai anche 
+otto esempi per quello.
+
+7
+00:00:34,360 --> 00:00:41,880
+E poi su e giù, aggiungi otto esempi 
+di te che dici la parola "su",
+
+8
+00:00:41,880 --> 00:00:43,280
+e la parola "giù".
+
+9
+00:00:43,280 --> 00:00:54,400
+Ne aggiungerai otto in modo da 
+avere abbastanza dati per addestrare il tuo modello.
+

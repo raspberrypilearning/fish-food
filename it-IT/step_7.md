@@ -13,7 +13,7 @@ title: Mostrami come
 
 Aggiungi il codice indicato nei cerchi allo sprite **Cibo**.
 
-![Codice Scratch: Imposta il punteggio a 0, mostra, ripeti fino alla posizione y < -170, cambiare y di -3, se tocca il pesce quindi cambiare il punteggio di 1, nascondere.] (images/score-hint.png)
+![Codice Scratch: Imposta il punteggio a 0, mostra, ripeti fino alla posizione y < -170, cambiare y di -3, se tocca il pesce quindi cambiare il punteggio di 1, nascondere.](images/score-hint.png)
 
 --- /collapse ---
 

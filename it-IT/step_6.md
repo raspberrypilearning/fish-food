@@ -54,7 +54,7 @@ Osserva il codice che hai per spostare il pesce verso l'alto, poi prova a ricava
 title: Mostrami come
 ---
 
-![Si aggiungono tre coppie di blocchi: 'Quando sento sinistra' e 'punta nella direzione -90'; 'Quando sento destra' e 'punta nella direzione 90'; 'Quando sento giù' e 'punta nella direzione 180'. (images/finished-code.png)
+![Si aggiungono tre coppie di blocchi: 'Quando sento sinistra' e 'punta nella direzione -90'; 'Quando sento destra' e 'punta nella direzione 90'; 'Quando sento giù' e 'punta nella direzione 180'.] (images/finished-code.png)
 
 --- /collapse ---
 

@@ -10,7 +10,7 @@ Hai raccolto gli esempi di cui hai bisogno, ora utilizzerai questi esempi per fo
 
 --- task ---
 
-Clicca su **< Torna al progetto** nell'angolo in alto a sinistra.
+Clicca su **Torna al progetto** nell'angolo in alto a sinistra.
 
 Clicca su **Impara & Testa**.
 

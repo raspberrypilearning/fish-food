@@ -2,7 +2,7 @@
 
 <html>
 <div style="position: relative; width: 100%; overflow: hidden; padding-top: 56.25%;">
-<p><iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/Gy54IjEGRTY?rel=0&cc_load_policy=1" width="560" height="315" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe></p>
+<p><iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/Gy54IjEGRTY?rel=0&cc_load_policy=1&cc_lang_pref=it" width="560" height="315" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe></p>
 </div>
 </html>
 
@@ -10,7 +10,7 @@ Ora che il tuo modello può distinguere tra le parole, puoi usarle in un program
 
 --- task ---
 
-Clicca sul link **< Torna ai progetti**.
+Clicca sul link **Torna ai progetti**.
 
 Fare clic su **Programma**.
 
@@ -28,7 +28,7 @@ Fai clic su Modelli di progetto in alto e seleziona il progetto "Cibo per pesci"
 
 Il sito Machine Learning for Kids ha aggiunto alcuni blocchi speciali a Scratch per permetterti di utilizzare il modello che hai appena insegnato. Li trovi in fondo all'elenco dei blocchi.
 
-Una lista di nuovi blocchi creati da Machine Learning for Kids, con istruzioni come 'Inizia ad ascoltare', 'Smetti di ascoltare' e 'Quando sento sinistra'.](images/new-blocks.png)
+![Una lista di nuovi blocchi creati da Machine Learning for Kids, con istruzioni come 'Inizia ad ascoltare', 'Smetti di ascoltare' e 'Quando sento sinistra'.](images/new-blocks.png)
 
 --- task ---
 

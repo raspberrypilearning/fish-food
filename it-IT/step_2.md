@@ -6,15 +6,15 @@
 </div>
 </html>
 
-\--- task ---
+--- task ---
 
 Vai su [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk/#!/login){:target="_blank"} in un browser web.
 
 Clicca su **Prova subito**.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Clicca su **Progetti** nella barra dei menu in alto.
 
@@ -26,9 +26,9 @@ Dai un nome al tuo progetto `Cibo per pesci` e impostalo per imparare a riconosc
 Ora dovresti vedere 'Cibo per pesci' nella lista dei progetti. Clicca sul progetto.
 ![Elenco progetti con cibo di pesce elencato.](images/projects-list.png)
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Fare clic sul pulsante **Addestramento**.
 ![Menù principale del progetto con una freccia che punta al pulsante Addestramento.](images/project-train.png)
@@ -37,7 +37,7 @@ Se vedi un messaggio pop-up che chiede di usare il microfono, fai clic su **Cons
 
 ![Messaggio pop-up che chiede di consentire l'uso del microfono.](images/allow-microphone.png)
 
-\--- /task ---
+--- /task ---
 
 
 

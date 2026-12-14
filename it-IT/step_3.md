@@ -8,7 +8,7 @@
 
 In primo luogo, raccoglierai campioni di rumore di fondo. Questo aiuterà il tuo modello di apprendimento automatico distinguere i comandi vocali dal rumore di fondo dove ti trovi.
 
-\--- task ---
+--- task ---
 
 Clicca sul pulsante **+ Aggiungi esempio** nel **rumore di fondo**.
 
@@ -17,11 +17,11 @@ Fai clic sul microfono ma non dire nulla per registrare 2 secondi di rumore di f
 
 Clicca sul pulsante **Aggiungi** per salvare la registrazione.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Ripetere questi passaggi fino ad avere **almeno 8 esempi** di rumore di fondo.
 ![Contenitore riempito con 8 esempi di rumore di fondo.](images/8-background.png)
 
-\--- /task ---
+--- /task ---

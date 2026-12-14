@@ -10,7 +10,7 @@ Avrai bisogno di un **microfono**.
 
 ---
 
-## titolo: Dove sono memorizzati i comandi vocali?
+title: Dove sono memorizzati i comandi vocali?
 
 - Questo progetto usa una tecnologia chiamata 'apprendimento automatico'. I sistemi di apprendimento automatico sono formati utilizzando una grande quantità di dati.
 - Per questo progetto non dovrai creare un account o effettuare l'accesso. Per questo progetto, gli esempi che utilizzi per rendere il modello vengono memorizzati solo temporaneamente nel tuo browser (solo sul tuo dispositivo).

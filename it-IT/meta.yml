@@ -1,4 +1,3 @@
----
 title: Cibo per pesci
 hero_image: images/banner.png
 description: Controlla un pesce usando solo la tua voce e indirizzalo verso il cibo
@@ -10,14 +9,14 @@ steps:
   - title: Cosa creerai
   - title: Imposta il progetto
     completion:
-      - engaged
+    - engaged
   - title: Rumore di fondo
   - title: Registra le direzioni
   - title: Addestra il modello
   - title: Sposta il pesce
     completion:
-      - internal
+    - internal
   - title: Sfida
     challenge: true
     completion:
-      - external
+    - external

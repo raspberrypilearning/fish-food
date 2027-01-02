@@ -1,10 +1,3 @@
 ## Cosa puoi fare adesso?
 
-Ci sono molti altri progetti di apprendimento automatico e intelligenza artificiale nel percorso [Apprendimento automatico con Scratch](https://projects.raspberrypi.org/it-IT/pathways/scratch-machine-learning).
-
-***
-Questo progetto è stato tradotto da volontari:
-
-Giulia De Stefano
-
-Grazie ai volontari, possiamo offrire alle persone di tutto il mondo la possibilità di imparare nella loro lingua. Puoi aiutarci a raggiungere più persone offrendoti come volontario per la traduzione - puoi trovare maggiori informazioni su [rpf.io/translate](https://rpf.io/translate).
+Ci sono molti altri progetti di apprendimento automatico e intelligenza artificiale nel percorso [Apprendimento automatico con Scratch](https://projects.raspberrypi.org/en/pathways/scratch-machine-learning).
